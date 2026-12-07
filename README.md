@@ -21,7 +21,7 @@ A bookish, minimal publishing-house website powered by [Cosmic](https://www.cosm
 
 Want to create your own version of this project with all the content and structure? Clone this Cosmic bucket and code repository to get started instantly:
 
-[![Clone this Project](https://img.shields.io/badge/Clone%20this%20Project-29abe2?style=for-the-badge&logo=cosmic&logoColor=white)](https://app.cosmicjs.com/projects/new?clone_bucket=6afdf26a48f83858e228fb12&clone_repository=6afdf75bec710b333fc5e0da)
+[![Clone this Project](https://img.shields.io/badge/Clone%20this%20Project-29abe2?style=for-the-badge&logo=cosmic&logoColor=white)](https://app.cosmicjs.com/projects/new?clone_bucket=6b1601ffbd2e33829f001cc6&clone_repository=6afdf75bec710b333fc5e0da)
 
 ## Prompts
 
